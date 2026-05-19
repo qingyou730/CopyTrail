@@ -4,6 +4,10 @@ CopyTrail is a native, local-first clipboard history app for macOS and Windows. 
 
 官网 / Official website: https://copytrail.dyd730515.workers.dev/
 
+<p align="center">
+  <img src="docs/copytrail-preview.png" alt="CopyTrail clipboard history app preview" width="720">
+</p>
+
 CopyTrail 是一个原生剪贴板历史工具，适合正在寻找 clipboard history、clipboard manager、copy history、paste history、Mac clipboard history、Windows clipboard history、Maccy alternative、CopyQ alternative、Ditto alternative、Clipy alternative、PastePal alternative、Raycast Clipboard alternative 或 Alfred Clipboard alternative 的用户。无需账号，默认中文，剪贴板历史保存在用户本机。
 
 ## Features
