@@ -1,0 +1,22 @@
+{
+  "app": "CopyTrail",
+  "version": "1.0.0",
+  "releasedAt": "2026-05-19",
+  "downloads": {
+    "macos": {
+      "name": "CopyTrail-1.0.0-macOS.dmg",
+      "url": "/downloads/CopyTrail-1.0.0-macOS.dmg",
+      "sha256": "263bbf2a31f89610bc6f70640f027077877da9bdd1972787f6c18c5eb17a474b"
+    },
+    "windows": {
+      "name": "CopyTrail-Setup-1.0.0-win-x64.exe",
+      "url": "/downloads/CopyTrail-Setup-1.0.0-win-x64.exe",
+      "sha256": "6ab23fbae08873d18712868de5289768612141a8445ef9693e19d0fd48101b53"
+    },
+    "windowsPortable": {
+      "name": "CopyTrail-1.0.0-win-x64-portable.zip",
+      "url": "/downloads/CopyTrail-1.0.0-win-x64-portable.zip",
+      "sha256": "0c6f1a204ebcc363e0daa7127ebcecb7e4c92cdfb55818cc04823ffb8a7b575b"
+    }
+  }
+}

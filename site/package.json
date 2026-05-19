@@ -1,0 +1,14 @@
+{
+  "name": "copytrail-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static marketing and download site for CopyTrail on Cloudflare Workers Static Assets.",
+  "scripts": {
+    "dev": "XDG_CONFIG_HOME=.wrangler-config wrangler dev",
+    "deploy": "XDG_CONFIG_HOME=.wrangler-config wrangler deploy",
+    "check": "XDG_CONFIG_HOME=.wrangler-config wrangler deploy --dry-run"
+  },
+  "devDependencies": {
+    "wrangler": "latest"
+  }
+}

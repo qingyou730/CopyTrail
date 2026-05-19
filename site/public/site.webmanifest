@@ -1,0 +1,17 @@
+{
+  "name": "CopyTrail",
+  "short_name": "CopyTrail",
+  "description": "Native clipboard history manager for macOS and Windows.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f4ee",
+  "theme_color": "#f7f4ee",
+  "icons": [
+    {
+      "src": "/assets/copytrail-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+.DS_Store
+
+# Swift / macOS build output
+.build/
+.swiftpm/
+dist/
+*.dSYM/
+
+# Local package caches
+.dotnet_home/
+.nuget/
+
+# Windows / .NET build output
+bin/
+obj/
+windows/**/bin/
+windows/**/obj/
+windows/**/build/
+windows/**/dist/
+
+# JavaScript dependencies and Cloudflare local auth
+site/node_modules/
+site/.wrangler-config/
+site/.wrangler/
+
+# Generated installers should be attached to GitHub Releases, not committed.
+*.dmg
+*.exe
+*.zip
+!site/public/downloads/releases.json
+
+# Local environment files
+.env
+.env.*
+*.local
