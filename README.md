@@ -77,6 +77,24 @@ chmod +x scripts/build-dmg.sh
 scripts/build-dmg.sh
 ```
 
+Build a Developer ID signed and notarized macOS DMG for public release:
+
+```bash
+security find-identity -v -p codesigning
+
+xcrun notarytool store-credentials copytrail-notary \
+  --apple-id "your-apple-id@example.com" \
+  --team-id "YOURTEAMID" \
+  --password "your-app-specific-password"
+
+COPYTRAIL_SIGNING_IDENTITY="Developer ID Application: Your Name (YOURTEAMID)" \
+COPYTRAIL_NOTARY_PROFILE="copytrail-notary" \
+COPYTRAIL_NOTARIZE=1 \
+scripts/build-dmg.sh
+```
+
+The notarized DMG flow signs the app with hardened runtime, creates the DMG, signs the DMG, submits it to Apple notarization, staples the notarization ticket, and validates the final artifact. Use an Apple app-specific password, not your normal Apple ID password.
+
 macOS clipboard history storage path:
 
 ```text
